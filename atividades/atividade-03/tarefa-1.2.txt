@@ -1,0 +1,1 @@
+Evita repetição no código, deixa o código mais legível e mais previsível.
