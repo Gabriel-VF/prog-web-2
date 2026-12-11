@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <link href="css/style.css" rel="stylesheet">
+    <script src="index.js" defer></script>
+</head>
+
+<style>
+    .container {
+        display: grid;
+        width: 100%;
+        grid-template-columns: auto auto auto auto auto;
+        column-gap: 30pt;
+        row-gap: 30pt;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .image {
+        height: 300px;
+        width: 100%;
+    }
+
+    .mainImg {
+        width: 100%;
+        height: 700px;
+        border: none;
+        border-width: 3px;
+        object-fit: contain;
+    }
+</style>
+
+<body>
+    <div id="divFoco">
+        <img id="imgFoco" class="mainImg"></img>
+    </div>
+    <br>
+    <div id="mainDiv" , class="container"></div>
+</body>
+
+</html>
